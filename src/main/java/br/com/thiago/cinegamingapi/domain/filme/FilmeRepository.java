@@ -17,4 +17,6 @@ public interface FilmeRepository extends JpaRepository<Filme, Long> {
     List<Filme> findAllByAtivoTrue();
 
     List<Filme> findAllByCategoriaAndAtivoTrue(CategoriaFilme categoria);
+
+    boolean existsByIdAndAtivoTrue(Long idFilme);
 }

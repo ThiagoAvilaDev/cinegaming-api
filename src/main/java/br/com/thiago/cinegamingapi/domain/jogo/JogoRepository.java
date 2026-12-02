@@ -18,4 +18,6 @@ public interface JogoRepository extends JpaRepository<Jogo,Long> {
     List<Jogo> findAllByAtivoTrue();
 
     List<Jogo> findAllByCategoriaJogoAndAtivoTrue(CategoriaJogo categoria);
+
+    boolean existsByIdAndAtivoTrue(Long idJogo);
 }
